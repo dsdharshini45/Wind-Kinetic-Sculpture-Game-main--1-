@@ -1,0 +1,129 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aeolian Foundry - Kinetic Wind Sculptures</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="window-chrome">
+      <div class="brand">
+        <span class="brand-emblem" aria-hidden="true"></span>
+        <div>
+          <h1>Aeolian Foundry</h1>
+          <p class="subtitle">Kinetic Wind-Sculpture Expedition</p>
+        </div>
+      </div>
+
+      <div class="hud-strip">
+        <div class="hud-pill" title="Current wind intensity">
+          <span class="hud-label">WIND</span>
+          <span id="hud-wind" class="hud-value">14 kt</span>
+          <span id="hud-wind-bar" class="wind-meter"><i></i></span>
+        </div>
+        <div class="hud-pill" title="Resonance orbs collected">
+          <span class="hud-label">ORBS</span>
+          <span id="hud-orbs" class="hud-value">0 / 8</span>
+        </div>
+        <div class="hud-pill" title="Active zone">
+          <span class="hud-label">SECTOR</span>
+          <span id="hud-sector" class="hud-value">Lower Gears</span>
+        </div>
+      </div>
+
+      <div class="window-actions">
+        <button id="btn-menu" class="ctrl-btn" type="button" title="Open Start Menu (Esc)">Menu</button>
+        <button id="btn-mute" class="ctrl-btn" type="button" title="Toggle synthesized audio (M)">Sound: On</button>
+        <button id="btn-restart" class="ctrl-btn" type="button" title="Restart level (R)">Restart</button>
+      </div>
+    </header>
+
+    <main class="game-frame-wrap">
+      <div class="game-frame">
+        <canvas id="game-canvas" width="1280" height="720" tabindex="0"></canvas>
+
+        <!-- Start Menu Overlay -->
+        <section id="overlay-start" class="overlay visible" aria-label="Start menu">
+          <div class="overlay-card">
+            <div class="eyebrow">Kinetic Wind-Sculpture Platformer</div>
+            <h2>Aeolian Foundry</h2>
+            <p class="lead">
+              Reach the Sanctuary Beacon at the summit by riding spinning gears,
+              wind-driven conveyors, rotating shutter discs, and surging updrafts.
+            </p>
+            <div class="how-to-play">
+              <h3>How to Play</h3>
+              <div class="controls-grid">
+                <div><kbd>A</kbd> <kbd>D</kbd> / <kbd>&larr;</kbd> <kbd>&rarr;</kbd><span>Move left &amp; right</span></div>
+                <div><kbd>Space</kbd> / <kbd>W</kbd><span>Jump (hold in air to glide)</span></div>
+                <div><kbd>E</kbd> / <kbd>Shift</kbd><span>Wind Pulse to spin turbines</span></div>
+                <div><kbd>R</kbd> / <kbd>Esc</kbd><span>Reset checkpoint / Menu</span></div>
+              </div>
+            </div>
+            <button id="btn-play" class="primary-btn" type="button">Play</button>
+          </div>
+        </section>
+
+        <!-- Victory Overlay -->
+        <section id="overlay-win" class="overlay" aria-label="Victory screen">
+          <div class="overlay-card">
+            <div class="eyebrow">Sanctuary Beacon Lit</div>
+            <h2>Summit Reached</h2>
+            <p id="win-summary" class="lead">
+              You harmonized the grand wind spire and awakened the sanctuary rotor.
+            </p>
+            <button id="btn-play-again" class="primary-btn" type="button">Traverse Again</button>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="status-bar">
+      <span>Move: <b>A / D</b> or <b>Arrows</b></span>
+      <span>Jump &amp; Wind-Sail Glide: <b>Space</b> (hold in air)</span>
+      <span>Gust Pulse: <b>E</b> or <b>Shift</b></span>
+      <span>Checkpoint Reset: <b>R</b></span>
+    </footer>
+  </div>
+
+  <!-- Clean modular script loading (works both via file:// and http://) -->
+  <script defer src="src/core/math.js"></script>
+  <script defer src="src/core/input.js"></script>
+  <script defer src="src/core/audio.js"></script>
+  <script defer src="src/world/wind.js"></script>
+  <script defer src="src/world/mechanisms.js"></script>
+  <script defer src="src/entities/player.js"></script>
+  <script defer src="src/render/background.js"></script>
+  <script defer src="src/world/level.js"></script>
+  <script defer src="src/game.js"></script>
+  <script defer src="src/main.js"></script>
+  <script defer src="src/flash.js"></script>
+  <script defer src="src/freeze.js"></script>
+  <script defer src="src/conveyors.js"></script>
+  <script defer src="src/reversal.js"></script>
+  <script defer src="src/lulls.js"></script>
+  <script defer src="src/boarding.js"></script>
+  <script defer src="src/scoring.js"></script>
+  <script defer src="src/hud.js"></script>
+  <script defer src="src/flow.js"></script>
+  <script defer src="src/tuning.js"></script>
+  <script defer src="src/sounds.js"></script>
+  <script defer src="src/effects.js"></script>
+  <script defer src="src/highscore.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
